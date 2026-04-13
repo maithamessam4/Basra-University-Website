@@ -1,0 +1,1 @@
+import{c as o,d as r,g as t,i as a,j as e}from"./chunk-5JGBFHN7.js";var n=o("routeAnimations",[a("* <=> *",[e(":enter, :leave",[t({position:"absolute",left:0,opacity:0,width:"100%",transform:"scale(0.9)"})],{optional:!0}),e(":enter",[r("600ms ease",t({opacity:1,transform:"scale(1)"}))],{optional:!0})])]);export{n as a};
